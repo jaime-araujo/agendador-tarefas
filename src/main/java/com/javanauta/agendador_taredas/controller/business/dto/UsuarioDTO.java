@@ -2,8 +2,6 @@ package com.javanauta.agendador_taredas.controller.business.dto;
 
 import lombok.*;
 
-import java.util.List;
-
 @Getter
 @Setter
 @AllArgsConstructor
